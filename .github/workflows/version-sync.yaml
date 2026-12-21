@@ -6,7 +6,7 @@ permissions:
 
 on:
   schedule:
-    - cron: '30 0 * * *' # 00:30 UTC daily
+    - cron: '30 0 * * 1' # 00:30 UTC every Monday
   workflow_dispatch:
 
 jobs:
